@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalcCode | Register</title>
+    <meta name="author" content="Celeste M. Mande">
+    <meta name="description" content="Learn math and coding with interactive lessons, step-by-step explanations, and real-world projects. Build skills, track progress, and succeed.">
+    <meta name="keywords" content="learn math, learn coding,programming courses, algebra, JavaScript, coding for beginners">
+    <meta property="og:title" content="CalcCode | Learn Math & Coding">
+    <meta property="og:description" content="Interactive lessons, coding practice, and math tutorials for all levels.">
+    <meta property="og:url" content="https://planetceles.github.io/wdd231/finalproject/">
+    <meta property="og:locale" content="en-US">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CalcCode">
+    <meta property="og:image" content="">
+    <meta name="twitter:url" content="https://planetceles.github.io/wdd231/finalproject/">
+    <meta name="twitter:tile" content="CalcCode | Learn Math & Coding">
+    <meta name="twitter:description" content="Interactive lessons, coding practice, and math tutorials for all levels.">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="styles/cacode.css">
+    <link rel="stylesheet" href="styles/footer_calcode.css">
+    <link rel="stylesheet" href="styles/calcode_larger.css">
+    <link rel="stylesheet" href="styles/register.css">
+    <link rel="stylesheet" href="styles/last_visit.css">
+    <script type="module" src="scripts/calcode.js"></script>
+    <script src="scripts/dates_navigation.js" defer></script>
+    <script src="scripts/course_spot.js" defer></script>
+    <script src="scripts/register.js" defer></script>
+    <script src="scripts/last_visit.js" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text:ital@0;1&family=Edu+SA+Hand:wght@400..700&family=Fira+Code:wght@300..700&family=Gideon+Roman&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.ico">
+</head>
+<body>
+    <header>
+        <section class="logo-ham">
+            <div class="logo">
+            <a href="index.html">
+                <img src="images/calcode_logo.webp" alt="CalcCode Logo">
+            </a>
+        </div>
+        <button id="nav-button" class="hamburger" aria-label="navigation"></button>
+        </section>
+        
+        <nav id="nav-bar" class="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li class="current"><a href="register.html">Register</a></li>
+                </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Register Courses</h1>
+        <section>
+            <form method="get" action="thankyou.html" class="join-class">
+                <fieldset>
+                <legend>Personal Information</legend>
+                    <label>First Name<span class="red">*</span> <input type="text" name="fname" required autocomplete="given-name" title="Your First Name"></label>
+                    <label>Last Name<span class="red">*</span> <input type="text" name="last" required autocomplete="family-name" title="Your Last Name"></label>
+                    <label>Email<span class="red">*</span> <input type="email" name="email" required placeholder="youremail@gmail.com" autocomplete="email" title="Your Email"></label>
+                    <label>Phone Number<span class="red">*</span> <input type="tel" name="phone" required placeholder="123-456-7890" autocomplete="tel" title="Your Phone Number"></label>
+                </fieldset>
+
+                <fieldset>
+                <legend>Courses</legend>
+                <label>Course To Register<span class="red">*</span> <select name="coursesChoice" id="coursesChoice" required>
+                    <option disabled selected value="">Select Your Course...</option>
+                    <option value="algebra-fundamentals">algebra-fundamentals</option>
+                    <option value="Geometry Essentials">Geometry Essentials</option>
+                    <option value="Advanced Calculus">Advanced Calculus</option>
+                    <option value="JavaScript for Beginners">JavaScript for Beginners</option>
+                    <option value="HTML & CSS Mastery">HTML & CSS Mastery</option>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Data Structures & Algorithms">Data Structures & Algorithms</option>
+                    <option value="Statistics for Data Science">Statistics for Data Science</option>
+                    <option value="React Development">React Development</option>
+                    <option value="Linear Algebra">Linear Algebra</option>
+                </select> </label>
+                <label><input type="hidden" name="timestamp" id="timestamp"></label>
+            </fieldset>
+            <button type="submit">Register Course</button>
+            </form>
+
+            <div class="info">
+                <h2>Courses Information</h2>
+                <div id="course-info" class="course-info"></div>
+                <dialog id="myDialog">
+                    <div class="dialog-close">
+                        <h2></h2>
+                        <button>X</button>
+                
+                    </div>
+                    <h3></h3>
+                    <p></p>
+                </dialog>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="cal-address">
+            <a class="logo" href="index.html">
+                <img src="images/calcode_logo.webp" alt="CalcCode Logo">
+            </a>
+            <!-- <img class="logo" src="images/calcode_logo.webp" alt="CalcCode Logo"> -->
+            <p class="title"><strong>CalcCode</strong></p>
+            
+            <p class="road">Rifle Range Road</p>
+            <p class="street">Johannesburg, South Africa</p>
+        </div>
+
+        <div class="social">
+            <ul>
+                <li><a href="https://github.com/planetceles" target="_blank" rel="noopener"><img src="images/github.svg"
+                            alt="GitHub"></a></li>
+                <li><a href="https://www.linkedin.com/in/celestin-mande-mande1/" target="_blank" rel="noopener"><img
+                            src="images/linkedin.svg" alt="LinkedIn"></a></li>
+                <li><a href="https://www.facebook.com/celestmoise.mandemande" target="_blank" rel="noopener"><img
+                            src="images/facebook.svg" alt="Facebook"></a></li>
+                <li><a href="https://www.instagram.com/mandecmande/" target="_blank" rel="noopener"><img
+                            src="images/instagram.svg" alt="Instagram"></a></li>
+            </ul>
+        </div>
+
+        <div class="cal-code">
+            <div id="visit-message" class="visit-message">
+                
+            </div>
+            <p>&copy;<span id="current-year"></span>CalcCode</p>
+            <p><span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

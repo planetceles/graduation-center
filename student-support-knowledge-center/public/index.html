@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142d4e">
+<title>Student Support Knowledge Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><strong>Student Support</strong><span>KNOWLEDGE CENTER</span></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav active" data-view="dashboard"><span>▦</span> Overview</button>
+    <button class="nav" data-view="resources"><span>▤</span> Resource library <b id="sideCount">0</b></button>
+    <button class="nav" data-view="favorites"><span>☆</span> Favorites</button>
+    <div class="side-label">INSTITUTIONS</div>
+    <button class="nav institution-nav" data-filter-inst="BYU-Pathway Worldwide">BYU-Pathway</button>
+    <button class="nav institution-nav" data-filter-inst="Ensign College">Ensign College</button>
+    <button class="nav institution-nav" data-filter-inst="BYU-Idaho">BYU-Idaho</button>
+    <button class="nav institution-nav" data-filter-inst="BYU Provo">BYU Provo</button>
+    <button class="nav institution-nav" data-filter-inst="Church Educational System">Church Educational System</button>
+    <div class="side-label">TOOLS</div>
+    <button class="nav" data-view="issuefinder"><span>⌕</span> Issue finder</button>
+    <button class="nav" data-view="add"><span>＋</span> Add a resource</button>
+    <div class="sidebar-bottom"><div class="secure"><span class="dot"></span><div><strong>Private workspace</strong><small>Single-user reference library</small></div></div><small class="muted">Independent research tool · Not an official institutional website</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <div class="crumb">Workspace <span>/</span> <strong id="crumbCurrent">Overview</strong></div>
+      <div class="top-actions"><span class="date-chip" id="today"></span><span class="avatar">SS</span></div>
+    </header>
+
+    <section class="page" id="dashboardView">
+      <div class="welcome">
+        <div><div class="eyebrow">YOUR REFERENCE WORKSPACE</div><h1>Student Support<br><em>Knowledge Center</em></h1>
+        <p>A central place to find institutional policies, academic guidance, student resources, and official contacts.</p></div>
+        <div class="welcome-art"><div class="art-circle">✦</div><div class="art-book">▤</div></div>
+      </div>
+      <div class="search-panel">
+        <label for="globalSearch">What are you looking for?</label>
+        <div class="search-wrap"><span>⌕</span><input id="globalSearch" placeholder="Search graduation, REL credits, transfer courses, holds..." autocomplete="off"><kbd>Enter</kbd></div>
+        <div class="quick-tags"><span>Popular:</span><button data-query="graduation">Graduation</button><button data-query="religion">Religion credits</button><button data-query="transfer">Transfer credits</button><button data-query="catalog year">Catalog year</button></div>
+      </div>
+      <div class="section-head"><div><div class="eyebrow">BROWSE BY AREA</div><h2>Explore the knowledge center</h2></div><button class="text-button" data-open="resources">View all resources →</button></div>
+      <div class="category-grid" id="categoryGrid"></div>
+      <div class="section-head compact"><div><div class="eyebrow">QUICK ACCESS</div><h2>Core institutional resources</h2></div></div>
+      <div class="resource-list" id="coreList"></div>
+      <div class="notice"><span>ⓘ</span><div><strong>Policy reminder</strong><p>Always confirm the student's institution, credential, catalog year, and current official policy before applying a requirement. Similar institutions may have different rules.</p></div></div>
+    </section>
+
+    <section class="page hidden" id="resourcesView">
+      <div class="page-title"><div><div class="eyebrow">REFERENCE LIBRARY</div><h1>Resource library</h1><p>Search and filter official references across institutions.</p></div><button class="primary" data-open="add">＋ Add resource</button></div>
+      <div class="filters"><input id="librarySearch" placeholder="Search titles, descriptions, tags..."><select id="institutionFilter"><option value="">All institutions</option></select><select id="categoryFilter"><option value="">All categories</option></select><select id="typeFilter"><option value="">All types</option></select></div>
+      <div class="results-meta"><span id="resultCount">0 resources</span><span>Links open official external sources</span></div>
+      <div class="resource-list" id="libraryList"></div>
+    </section>
+
+    <section class="page hidden" id="favoritesView">
+      <div class="page-title"><div><div class="eyebrow">SAVED REFERENCES</div><h1>Your favorites</h1><p>Keep frequently used resources close at hand.</p></div></div>
+      <div class="resource-list" id="favoritesList"></div>
+    </section>
+
+    <section class="page hidden" id="issuefinderView">
+      <div class="page-title"><div><div class="eyebrow">CASE RESEARCH STARTER</div><h1>Student issue finder</h1><p>Use a concern or keyword to locate related references. This tool does not make academic determinations.</p></div></div>
+      <div class="issue-card"><label for="issueInput">Describe the student's concern</label><textarea id="issueInput" rows="3" placeholder="Example: Student says REL150 was completed but is not appearing on the graduation audit..."></textarea><div class="issue-actions"><select id="issueInstitution"><option value="">Any institution</option></select><button class="primary" id="findIssue">Find related resources</button></div></div>
+      <div id="issueResults"></div>
+      <div class="notice"><span>ⓘ</span><div><strong>Use as a research starting point</strong><p>Review the actual catalog, student's record, and applicable institutional procedure. Search results are keyword matches, not policy interpretations or approvals.</p></div></div>
+    </section>
+
+    <section class="page hidden" id="addView">
+      <div class="page-title"><div><div class="eyebrow">GROW YOUR LIBRARY</div><h1>Add a resource</h1><p>Save a policy, form, catalog page, department, or official support article.</p></div></div>
+      <form class="form-card" id="addForm">
+        <div class="form-grid">
+          <label>Resource title *<input name="title" required placeholder="e.g. Graduation application procedure"></label>
+          <label>Institution *<select name="institution" required><option value="">Select institution</option></select></label>
+          <label>Category *<select name="category" required><option value="">Select category</option></select></label>
+          <label>Resource type *<input name="type" required placeholder="Policy, catalog, contact directory..."></label>
+          <label class="wide">Official URL *<input name="url" type="url" required placeholder="https://..."></label>
+          <label class="wide">Description *<textarea name="description" required rows="3" placeholder="What does this resource explain and when should it be used?"></textarea></label>
+          <label class="wide">Search tags<input name="tags" placeholder="graduation, religion credits, transfer (comma separated)"></label>
+        </div>
+        <div class="form-footer"><span class="muted">Only add sources you trust. Verify the URL and policy owner.</span><button class="primary" type="submit">Save resource</button></div>
+        <div class="form-message" id="formMessage" role="status"></div>
+      </form>
+    </section>
+    <footer><span>Student Support Knowledge Center</span><span>Independent reference tool · Verify policies at their official source</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
