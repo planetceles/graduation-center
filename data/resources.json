@@ -1,427 +1,429 @@
-[
-  {
-    "id": "bp-catalog",
-    "title": "BYU-Pathway Academic Catalog (2026\u20132028)",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Academic Catalogs",
-    "type": "Catalog",
-    "url": "https://catalog.byupathway.edu/",
-    "description": "Official catalog for BYU-Pathway certificates, degrees, courses, partner institutions, and academic policies. Check the student's program version/catalog year before applying requirements.",
-    "verified": "2026-12-30",
-    "tags": [
-      "catalog year",
-      "graduation",
-      "program requirements",
-      "courses"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-student-services",
-    "title": "BYU-Pathway Student Services Catalog",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Student services hub",
-    "url": "https://studentservices.byupathway.edu/",
-    "description": "Guidance for academic calendars, course grade posting, transfer credit, institute transfer courses, graduation, student status, enrollment verification, academic exceptions, and FERPA.",
-    "verified": "2026-12-30",
-    "tags": [
-      "graduation",
-      "transfer",
-      "religion",
-      "FERPA",
-      "holds",
-      "records"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-help",
-    "title": "BYU-Pathway Help Center",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Help Center",
-    "url": "https://help.byupathway.edu/",
-    "description": "Official student-facing knowledge base and support request channel. Search the current article before advising on a procedure.",
-    "verified": "2026-12-30",
-    "tags": [
-      "support",
-      "student cases",
-      "help articles"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-support",
-    "title": "Student Support",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Support page",
-    "url": "https://www.byupathway.edu/student-support",
-    "description": "Support options for prospective, current, and returning students, including enrollment help and student support information.",
-    "verified": "2026-12-30",
-    "tags": [
-      "support",
-      "enrollment",
-      "contact"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-student-success",
-    "title": "Student Resources and Support",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Student resources",
-    "url": "https://www.byupathway.edu/student-success-resources",
-    "description": "Student success resources including the student portal, Dean of Students, career services, and mentoring.",
-    "verified": "2026-12-30",
-    "tags": [
-      "mentoring",
-      "wellness",
-      "career",
-      "student portal"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-portal",
-    "title": "Student Portal Overview",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Portal guide",
-    "url": "https://studentservices.byupathway.edu/portal/stdportaloverview",
-    "description": "Explains student portal areas for academics, profile, finances, documents, resources, and support. Use the student's authenticated portal for personal records.",
-    "verified": "2026-12-30",
-    "tags": [
-      "portal",
-      "degree progress audit",
-      "finances",
-      "documents"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-catalog-year",
-    "title": "My Academic Catalog Year",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Graduation & Credentials",
-    "type": "Policy guidance",
-    "url": "https://studentservices.byupathway.edu/portal/academic-catalog",
-    "description": "Explains how a student can locate the catalog year/program version for each credential in the Student Portal and notes the catalog expiration framework.",
-    "verified": "2026-12-30",
-    "tags": [
-      "catalog year",
-      "program version",
-      "graduation"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-transfer",
-    "title": "Transfer Credit Evaluation",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Transfer Credits",
-    "type": "Policy guidance",
-    "url": "https://studentservices.byupathway.edu/studentservices/transfercredit",
-    "description": "Official BYU-Pathway transfer credit process and eligibility guidance. Confirm the current policy and the student's degree audit before concluding that credit is missing or applicable.",
-    "verified": "2026-12-30",
-    "tags": [
-      "transfer credit",
-      "C-",
-      "degree audit",
-      "international"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-degrees",
-    "title": "Certificates and Degrees Overview",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Graduation & Credentials",
-    "type": "Program guidance",
-    "url": "https://studentservices.byupathway.edu/portal/certificates-and-degrees",
-    "description": "Explains declaring and changing online certificates and degrees through the Student Portal and career path options.",
-    "verified": "2026-12-30",
-    "tags": [
-      "credentials",
-      "degree declaration",
-      "career path"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-additional",
-    "title": "Additional Credentials Policy (KA-03667)",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Graduation & Credentials",
-    "type": "Help Center policy",
-    "url": "https://help.byupathway.edu/en-US/knowledgebase/article/?kb=KA-03667&lang=en",
-    "description": "Reference for additional degrees and credentials. Check the current article wording and catalog rules before determining eligibility or unique-credit requirements.",
-    "verified": "2026-12-30",
-    "tags": [
-      "additional degree",
-      "additional certificate",
-      "unique credits",
-      "duplicate"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "bp-portal-help",
-    "title": "New BYU-Pathway Portal Guide",
-    "institution": "BYU-Pathway Worldwide",
-    "category": "Student Services",
-    "type": "Portal guide",
-    "url": "https://resourcecenter.byupathway.edu/NEW-BYU-Pathway-Portal",
-    "description": "Portal transition and navigation guidance. Check that instructions match the student's current portal experience.",
-    "verified": "2026-12-30",
-    "tags": [
-      "portal",
-      "login",
-      "holds",
-      "registration"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "ensign-catalog",
-    "title": "Ensign College Academic Catalog (2026\u20132027)",
-    "institution": "Ensign College",
-    "category": "Academic Catalogs",
-    "type": "Catalog",
-    "url": "https://catalog.ensign.edu/",
-    "description": "Official Ensign College catalog for academic programs, courses, academic rules, and graduation requirements.",
-    "verified": "2026-12-30",
-    "tags": [
-      "catalog",
-      "graduation",
-      "courses",
-      "programs"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "ensign-catalog-archive",
-    "title": "Ensign College Catalog Archive and Policies",
-    "institution": "Ensign College",
-    "category": "Academic Policies",
-    "type": "Catalog archive",
-    "url": "https://www.ensign.edu/catalog",
-    "description": "Catalog archive and policy navigation. Check the catalog year applicable to the student's program.",
-    "verified": "2026-12-30",
-    "tags": [
-      "catalog year",
-      "archive",
-      "policy"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "ensign-policies",
-    "title": "Ensign College Academic Policies",
-    "institution": "Ensign College",
-    "category": "Academic Policies",
-    "type": "Policy directory",
-    "url": "https://catalog.ensign.edu/policies/policies",
-    "description": "Directory of Ensign College academic, administrative, and student policies, including academic standing, FERPA, accommodations, admissions, and course expiration.",
-    "verified": "2026-12-30",
-    "tags": [
-      "FERPA",
-      "academic standing",
-      "accommodations",
-      "course expiration"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "byui-home",
-    "title": "BYU-Idaho Official Website",
-    "institution": "BYU-Idaho",
-    "category": "Institutional Information",
-    "type": "Institution website",
-    "url": "https://www.byui.edu/",
-    "description": "Official BYU-Idaho website and starting point for campus and online student resources.",
-    "verified": "2026-12-30",
-    "tags": [
-      "institution",
-      "student resources"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byui-transfer",
-    "title": "BYU-Idaho Transfer Evaluation",
-    "institution": "BYU-Idaho",
-    "category": "Transfer Credits",
-    "type": "Transfer guidance",
-    "url": "https://www.byui.edu/transfer-evaluation/my-credit-transfer",
-    "description": "BYU-Idaho transfer credit information. These rules belong to BYU-Idaho and must not automatically be applied to BYU-Pathway or Ensign students.",
-    "verified": "2026-12-30",
-    "tags": [
-      "transfer",
-      "equivalency",
-      "religion"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "byui-contacts",
-    "title": "BYU-Idaho Campus Resources and Contacts",
-    "institution": "BYU-Idaho",
-    "category": "Contacts & Departments",
-    "type": "Directory",
-    "url": "https://www.byui.edu/mentoring/campus-resources",
-    "description": "Campus resource directory with Student Records and Registration, Academic Petitions, Financial Aid, Accessibility Services, and other offices.",
-    "verified": "2026-12-30",
-    "tags": [
-      "registrar",
-      "records",
-      "petitions",
-      "financial aid",
-      "accessibility"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byui-student-guide",
-    "title": "BYU-Idaho Student Guide",
-    "institution": "BYU-Idaho",
-    "category": "Academic Policies",
-    "type": "Student guide",
-    "url": "https://www.byui.edu/student-guide",
-    "description": "Student guide entry point. Verify the current guide and applicable program policies before using it in a case.",
-    "verified": "2026-12-30",
-    "tags": [
-      "student guide",
-      "policies"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byu-catalog",
-    "title": "BYU Provo Undergraduate Catalog (2026\u20132027)",
-    "institution": "BYU Provo",
-    "category": "Academic Catalogs",
-    "type": "Catalog",
-    "url": "https://catalog.byu.edu/",
-    "description": "Official undergraduate catalog for BYU Provo programs, courses, policies, and procedures. Do not substitute it for BYU-Pathway, Ensign, or BYU-Idaho rules.",
-    "verified": "2026-12-30",
-    "tags": [
-      "catalog",
-      "programs",
-      "academic policies"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byu-registrar",
-    "title": "BYU Provo Registrar",
-    "institution": "BYU Provo",
-    "category": "Student Services",
-    "type": "Registrar",
-    "url": "https://registrar.byu.edu/",
-    "description": "Registrar services and student records information for BYU Provo.",
-    "verified": "2026-12-30",
-    "tags": [
-      "registrar",
-      "records",
-      "registration"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byu-honor",
-    "title": "BYU Provo Honor Code",
-    "institution": "BYU Provo",
-    "category": "Academic Policies",
-    "type": "Policy resource",
-    "url": "https://honorcode.byu.edu/",
-    "description": "Honor Code information for BYU Provo. Confirm the relevant institution before applying any Honor Code process.",
-    "verified": "2026-12-30",
-    "tags": [
-      "honor code",
-      "conduct"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "ces-admin",
-    "title": "Church Educational System Administration",
-    "institution": "Church Educational System",
-    "category": "Leadership & Governance",
-    "type": "Leadership directory",
-    "url": "https://www.churchofjesuschrist.org/church-education/about/ces-administration?lang=eng",
-    "description": "Official CES Board of Trustees, Commissioner of Church Education, and higher education institution leadership listing. Leadership changes; verify before relying on names or titles.",
-    "verified": "2026-12-30",
-    "tags": [
-      "leadership",
-      "commissioner",
-      "presidents",
-      "governance"
-    ],
-    "priority": "Core"
-  },
-  {
-    "id": "ces-home",
-    "title": "Church Educational System",
-    "institution": "Church Educational System",
-    "category": "Institutional Information",
-    "type": "Institutional overview",
-    "url": "https://www.churchofjesuschrist.org/church-education?lang=eng",
-    "description": "Official Church Educational System information and institutional context.",
-    "verified": "2026-12-30",
-    "tags": [
-      "CES",
-      "institutions",
-      "Church education"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "byuh-home",
-    "title": "BYU\u2013Hawaii Official Website",
-    "institution": "BYU\u2013Hawaii",
-    "category": "Institutional Information",
-    "type": "Institution website",
-    "url": "https://www.byuh.edu/",
-    "description": "Official BYU\u2013Hawaii website. Its academic policies and programs are separate from the other CES institutions.",
-    "verified": "2026-12-30",
-    "tags": [
-      "institution",
-      "student resources"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "nwccu",
-    "title": "Northwest Commission on Colleges and Universities",
-    "institution": "External / Accreditation",
-    "category": "Accreditation",
-    "type": "Accreditor",
-    "url": "https://nwccu.org/",
-    "description": "Accreditor website for institutional accreditation information. Verify accreditation status directly with the accreditor and institution.",
-    "verified": "2026-12-30",
-    "tags": [
-      "accreditation",
-      "institutional status"
-    ],
-    "priority": "Reference"
-  },
-  {
-    "id": "ferpa",
-    "title": "U.S. Department of Education \u2013 FERPA",
-    "institution": "External / Federal Resources",
-    "category": "Privacy & Compliance",
-    "type": "Federal guidance",
-    "url": "https://studentprivacy.ed.gov/ferpa",
-    "description": "Federal FERPA guidance. Follow institutional procedures and authorized access rules when handling student education records.",
-    "verified": "2026-12-30",
-    "tags": [
-      "FERPA",
-      "privacy",
-      "student records"
-    ],
-    "priority": "Core"
-  }
-]
+{
+  "resources": [
+    {
+      "id": "bp-catalog",
+      "title": "BYU-Pathway Academic Catalog (2026\u20132028)",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Academic Catalogs",
+      "type": "Catalog",
+      "url": "https://catalog.byupathway.edu/",
+      "description": "Official catalog for BYU-Pathway certificates, degrees, courses, partner institutions, and academic policies. Check the student's program version/catalog year before applying requirements.",
+      "verified": "2026-12-30",
+      "tags": [
+        "catalog year",
+        "graduation",
+        "program requirements",
+        "courses"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-student-services",
+      "title": "BYU-Pathway Student Services Catalog",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Student services hub",
+      "url": "https://studentservices.byupathway.edu/",
+      "description": "Guidance for academic calendars, course grade posting, transfer credit, institute transfer courses, graduation, student status, enrollment verification, academic exceptions, and FERPA.",
+      "verified": "2026-12-30",
+      "tags": [
+        "graduation",
+        "transfer",
+        "religion",
+        "FERPA",
+        "holds",
+        "records"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-help",
+      "title": "BYU-Pathway Help Center",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Help Center",
+      "url": "https://help.byupathway.edu/",
+      "description": "Official student-facing knowledge base and support request channel. Search the current article before advising on a procedure.",
+      "verified": "2026-12-30",
+      "tags": [
+        "support",
+        "student cases",
+        "help articles"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-support",
+      "title": "Student Support",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Support page",
+      "url": "https://www.byupathway.edu/student-support",
+      "description": "Support options for prospective, current, and returning students, including enrollment help and student support information.",
+      "verified": "2026-12-30",
+      "tags": [
+        "support",
+        "enrollment",
+        "contact"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-student-success",
+      "title": "Student Resources and Support",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Student resources",
+      "url": "https://www.byupathway.edu/student-success-resources",
+      "description": "Student success resources including the student portal, Dean of Students, career services, and mentoring.",
+      "verified": "2026-12-30",
+      "tags": [
+        "mentoring",
+        "wellness",
+        "career",
+        "student portal"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-portal",
+      "title": "Student Portal Overview",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Portal guide",
+      "url": "https://studentservices.byupathway.edu/portal/stdportaloverview",
+      "description": "Explains student portal areas for academics, profile, finances, documents, resources, and support. Use the student's authenticated portal for personal records.",
+      "verified": "2026-12-30",
+      "tags": [
+        "portal",
+        "degree progress audit",
+        "finances",
+        "documents"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-catalog-year",
+      "title": "My Academic Catalog Year",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Graduation & Credentials",
+      "type": "Policy guidance",
+      "url": "https://studentservices.byupathway.edu/portal/academic-catalog",
+      "description": "Explains how a student can locate the catalog year/program version for each credential in the Student Portal and notes the catalog expiration framework.",
+      "verified": "2026-12-30",
+      "tags": [
+        "catalog year",
+        "program version",
+        "graduation"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-transfer",
+      "title": "Transfer Credit Evaluation",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Transfer Credits",
+      "type": "Policy guidance",
+      "url": "https://studentservices.byupathway.edu/studentservices/transfercredit",
+      "description": "Official BYU-Pathway transfer credit process and eligibility guidance. Confirm the current policy and the student's degree audit before concluding that credit is missing or applicable.",
+      "verified": "2026-12-30",
+      "tags": [
+        "transfer credit",
+        "C-",
+        "degree audit",
+        "international"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-degrees",
+      "title": "Certificates and Degrees Overview",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Graduation & Credentials",
+      "type": "Program guidance",
+      "url": "https://studentservices.byupathway.edu/portal/certificates-and-degrees",
+      "description": "Explains declaring and changing online certificates and degrees through the Student Portal and career path options.",
+      "verified": "2026-12-30",
+      "tags": [
+        "credentials",
+        "degree declaration",
+        "career path"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-additional",
+      "title": "Additional Credentials Policy (KA-03667)",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Graduation & Credentials",
+      "type": "Help Center policy",
+      "url": "https://help.byupathway.edu/en-US/knowledgebase/article/?kb=KA-03667&lang=en",
+      "description": "Reference for additional degrees and credentials. Check the current article wording and catalog rules before determining eligibility or unique-credit requirements.",
+      "verified": "2026-12-30",
+      "tags": [
+        "additional degree",
+        "additional certificate",
+        "unique credits",
+        "duplicate"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "bp-portal-help",
+      "title": "New BYU-Pathway Portal Guide",
+      "institution": "BYU-Pathway Worldwide",
+      "category": "Student Services",
+      "type": "Portal guide",
+      "url": "https://resourcecenter.byupathway.edu/NEW-BYU-Pathway-Portal",
+      "description": "Portal transition and navigation guidance. Check that instructions match the student's current portal experience.",
+      "verified": "2026-12-30",
+      "tags": [
+        "portal",
+        "login",
+        "holds",
+        "registration"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "ensign-catalog",
+      "title": "Ensign College Academic Catalog (2026\u20132027)",
+      "institution": "Ensign College",
+      "category": "Academic Catalogs",
+      "type": "Catalog",
+      "url": "https://catalog.ensign.edu/",
+      "description": "Official Ensign College catalog for academic programs, courses, academic rules, and graduation requirements.",
+      "verified": "2026-12-30",
+      "tags": [
+        "catalog",
+        "graduation",
+        "courses",
+        "programs"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "ensign-catalog-archive",
+      "title": "Ensign College Catalog Archive and Policies",
+      "institution": "Ensign College",
+      "category": "Academic Policies",
+      "type": "Catalog archive",
+      "url": "https://www.ensign.edu/catalog",
+      "description": "Catalog archive and policy navigation. Check the catalog year applicable to the student's program.",
+      "verified": "2026-12-30",
+      "tags": [
+        "catalog year",
+        "archive",
+        "policy"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "ensign-policies",
+      "title": "Ensign College Academic Policies",
+      "institution": "Ensign College",
+      "category": "Academic Policies",
+      "type": "Policy directory",
+      "url": "https://catalog.ensign.edu/policies/policies",
+      "description": "Directory of Ensign College academic, administrative, and student policies, including academic standing, FERPA, accommodations, admissions, and course expiration.",
+      "verified": "2026-12-30",
+      "tags": [
+        "FERPA",
+        "academic standing",
+        "accommodations",
+        "course expiration"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "byui-home",
+      "title": "BYU-Idaho Official Website",
+      "institution": "BYU-Idaho",
+      "category": "Institutional Information",
+      "type": "Institution website",
+      "url": "https://www.byui.edu/",
+      "description": "Official BYU-Idaho website and starting point for campus and online student resources.",
+      "verified": "2026-12-30",
+      "tags": [
+        "institution",
+        "student resources"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byui-transfer",
+      "title": "BYU-Idaho Transfer Evaluation",
+      "institution": "BYU-Idaho",
+      "category": "Transfer Credits",
+      "type": "Transfer guidance",
+      "url": "https://www.byui.edu/transfer-evaluation/my-credit-transfer",
+      "description": "BYU-Idaho transfer credit information. These rules belong to BYU-Idaho and must not automatically be applied to BYU-Pathway or Ensign students.",
+      "verified": "2026-12-30",
+      "tags": [
+        "transfer",
+        "equivalency",
+        "religion"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "byui-contacts",
+      "title": "BYU-Idaho Campus Resources and Contacts",
+      "institution": "BYU-Idaho",
+      "category": "Contacts & Departments",
+      "type": "Directory",
+      "url": "https://www.byui.edu/mentoring/campus-resources",
+      "description": "Campus resource directory with Student Records and Registration, Academic Petitions, Financial Aid, Accessibility Services, and other offices.",
+      "verified": "2026-12-30",
+      "tags": [
+        "registrar",
+        "records",
+        "petitions",
+        "financial aid",
+        "accessibility"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byui-student-guide",
+      "title": "BYU-Idaho Student Guide",
+      "institution": "BYU-Idaho",
+      "category": "Academic Policies",
+      "type": "Student guide",
+      "url": "https://www.byui.edu/student-guide",
+      "description": "Student guide entry point. Verify the current guide and applicable program policies before using it in a case.",
+      "verified": "2026-12-30",
+      "tags": [
+        "student guide",
+        "policies"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byu-catalog",
+      "title": "BYU Provo Undergraduate Catalog (2026\u20132027)",
+      "institution": "BYU Provo",
+      "category": "Academic Catalogs",
+      "type": "Catalog",
+      "url": "https://catalog.byu.edu/",
+      "description": "Official undergraduate catalog for BYU Provo programs, courses, policies, and procedures. Do not substitute it for BYU-Pathway, Ensign, or BYU-Idaho rules.",
+      "verified": "2026-12-30",
+      "tags": [
+        "catalog",
+        "programs",
+        "academic policies"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byu-registrar",
+      "title": "BYU Provo Registrar",
+      "institution": "BYU Provo",
+      "category": "Student Services",
+      "type": "Registrar",
+      "url": "https://registrar.byu.edu/",
+      "description": "Registrar services and student records information for BYU Provo.",
+      "verified": "2026-12-30",
+      "tags": [
+        "registrar",
+        "records",
+        "registration"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byu-honor",
+      "title": "BYU Provo Honor Code",
+      "institution": "BYU Provo",
+      "category": "Academic Policies",
+      "type": "Policy resource",
+      "url": "https://honorcode.byu.edu/",
+      "description": "Honor Code information for BYU Provo. Confirm the relevant institution before applying any Honor Code process.",
+      "verified": "2026-12-30",
+      "tags": [
+        "honor code",
+        "conduct"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "ces-admin",
+      "title": "Church Educational System Administration",
+      "institution": "Church Educational System",
+      "category": "Leadership & Governance",
+      "type": "Leadership directory",
+      "url": "https://www.churchofjesuschrist.org/church-education/about/ces-administration?lang=eng",
+      "description": "Official CES Board of Trustees, Commissioner of Church Education, and higher education institution leadership listing. Leadership changes; verify before relying on names or titles.",
+      "verified": "2026-12-30",
+      "tags": [
+        "leadership",
+        "commissioner",
+        "presidents",
+        "governance"
+      ],
+      "priority": "Core"
+    },
+    {
+      "id": "ces-home",
+      "title": "Church Educational System",
+      "institution": "Church Educational System",
+      "category": "Institutional Information",
+      "type": "Institutional overview",
+      "url": "https://www.churchofjesuschrist.org/church-education?lang=eng",
+      "description": "Official Church Educational System information and institutional context.",
+      "verified": "2026-12-30",
+      "tags": [
+        "CES",
+        "institutions",
+        "Church education"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "byuh-home",
+      "title": "BYU\u2013Hawaii Official Website",
+      "institution": "BYU\u2013Hawaii",
+      "category": "Institutional Information",
+      "type": "Institution website",
+      "url": "https://www.byuh.edu/",
+      "description": "Official BYU\u2013Hawaii website. Its academic policies and programs are separate from the other CES institutions.",
+      "verified": "2026-12-30",
+      "tags": [
+        "institution",
+        "student resources"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "nwccu",
+      "title": "Northwest Commission on Colleges and Universities",
+      "institution": "External / Accreditation",
+      "category": "Accreditation",
+      "type": "Accreditor",
+      "url": "https://nwccu.org/",
+      "description": "Accreditor website for institutional accreditation information. Verify accreditation status directly with the accreditor and institution.",
+      "verified": "2026-12-30",
+      "tags": [
+        "accreditation",
+        "institutional status"
+      ],
+      "priority": "Reference"
+    },
+    {
+      "id": "ferpa",
+      "title": "U.S. Department of Education \u2013 FERPA",
+      "institution": "External / Federal Resources",
+      "category": "Privacy & Compliance",
+      "type": "Federal guidance",
+      "url": "https://studentprivacy.ed.gov/ferpa",
+      "description": "Federal FERPA guidance. Follow institutional procedures and authorized access rules when handling student education records.",
+      "verified": "2026-12-30",
+      "tags": [
+        "FERPA",
+        "privacy",
+        "student records"
+      ],
+      "priority": "Core"
+    }
+  ]
+}
